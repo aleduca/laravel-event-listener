@@ -14,15 +14,15 @@ class UserRegisterMail extends Mailable
 {
 	use Queueable, SerializesModels;
 
-	public array $contact;
+	// public array $contact;
 
 	/**
 	 * Create a new message instance.
 	 */
 	public function __construct(public User $user)
 	{
-		$this->contact['name'] = 'Alexandre Cardoso';
-		$this->contact['email'] = 'email@contato.com.br';
+		// $this->contact['name'] = 'Alexandre Cardoso';
+		// $this->contact['email'] = 'email@contato.com.br';
 	}
 
 	/**
@@ -31,7 +31,7 @@ class UserRegisterMail extends Mailable
 	public function envelope(): Envelope
 	{
 		return new Envelope(
-			new Address($this->contact['email'], $this->contact['name']),
+			new Address('email@email.com.br', 'Alexandre Cardoso'),
 			to: $this->user->email,
 			subject: 'User Register Mail',
 		);

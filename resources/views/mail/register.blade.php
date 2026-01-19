@@ -18,7 +18,7 @@
     </h1>
 
     <p>
-      Você <strong>{{ $contact['name'] }}</strong> acabou de se registrar no site tal...
+      Você acabou de se registrar no site tal...
     </p>
 
     <p style="
